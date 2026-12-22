@@ -1,4 +1,4 @@
-# Hi, I'm Luis 👋
+# Hi, I'm LAZR 👋
 
 > *I love the web. 🌐 I just hate what corporations did to it. 💔*
 
